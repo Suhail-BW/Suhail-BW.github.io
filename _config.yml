@@ -1,13 +1,13 @@
 # Site settings
 title: Suhail Bashir
-description: Computer Science Master's student at University of Oulu researching Vision-Language Models and multimodal alignment
+description: PhD student at Tampere University working on computer vision, vision-language models and multimodal learning
 url: https://suhail-bw.github.io
 baseurl: ""
 
 # Author information
 author:
   name: Suhail Bashir
-  email: suhail.bashir@epfl.ch
+  email: suhailbashirwani3@gmail.com
 
 # Build settings
 markdown: kramdown
