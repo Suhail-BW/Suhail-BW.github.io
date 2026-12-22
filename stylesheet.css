@@ -138,9 +138,14 @@ main > h1:first-child {
 }
 
 .news li {
-  margin-bottom: 12px;
-  padding-left: 16px;
-  border-left: 3px solid var(--highlight);
+  display: flex;
+  gap: 20px;
+  margin-bottom: 8px;
+}
+
+.news strong {
+  flex: 0 0 76px;
+  color: var(--accent);
 }
 
 .entry {
