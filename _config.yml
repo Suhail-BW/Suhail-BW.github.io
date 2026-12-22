@@ -1,6 +1,6 @@
 # Site settings
 title: Suhail Bashir
-description: PhD student at Tampere University working on computer vision, vision-language models and multimodal learning
+description: PhD student at Tampere University working on test-time adaptation and continual learning of multimodal foundation models
 url: https://suhail-bw.github.io
 baseurl: ""
 
