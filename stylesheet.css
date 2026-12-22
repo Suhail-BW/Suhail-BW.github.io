@@ -121,6 +121,24 @@ main > h1:first-child {
   object-position: top;
 }
 
+.quote {
+  clear: both;
+  margin: 48px 0;
+}
+
+.quote blockquote {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 26px;
+  line-height: 1.4;
+  color: var(--accent);
+}
+
+.quote figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+}
+
 .news-title {
   clear: both;
 }
