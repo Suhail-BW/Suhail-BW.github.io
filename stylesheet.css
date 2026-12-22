@@ -112,31 +112,38 @@ main > h1:first-child {
 }
 
 .photo {
+  position: relative;
   float: right;
-  width: 180px;
-  height: 216px;
+  width: 200px;
+  height: 250px;
   margin: 8px 10px 24px 40px;
   box-shadow: 10px 10px 0 var(--highlight);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: top;
 }
 
-.quote {
-  clear: both;
-  margin: 48px 0;
+.photo figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 36px 12px 10px;
+  background: linear-gradient(transparent, rgb(12 32 36 / 85%) 45%);
+  color: #fff;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.35;
 }
 
-.quote blockquote {
-  margin: 0;
-  font-family: var(--display);
-  font-size: 26px;
-  line-height: 1.4;
-  color: var(--accent);
-}
-
-.quote figcaption {
-  margin-top: 8px;
-  color: var(--muted);
+.photo figcaption span {
+  display: block;
+  margin-top: 2px;
+  font-style: normal;
+  opacity: 0.85;
 }
 
 .news-title {
@@ -249,9 +256,6 @@ mjx-container[display="true"] {
 
   .photo {
     float: none;
-    display: block;
-    width: 130px;
-    height: 156px;
     margin: 0 0 36px;
   }
 }
