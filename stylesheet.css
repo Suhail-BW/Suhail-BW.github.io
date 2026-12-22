@@ -121,6 +121,22 @@ main > h1:first-child {
   object-position: top;
 }
 
+.news-title {
+  clear: both;
+}
+
+.news {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news li {
+  margin-bottom: 12px;
+  padding-left: 16px;
+  border-left: 3px solid var(--highlight);
+}
+
 .entry {
   margin-bottom: 32px;
 }
