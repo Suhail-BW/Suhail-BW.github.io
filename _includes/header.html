@@ -8,7 +8,8 @@
     </div>
   </div>
   <nav class="site-nav">
-    <a href="{{ '/research/' | relative_url }}">Research</a>
-    <a href="{{ '/blog/' | relative_url }}">Writing</a>
+    {% unless page.url == '/' %}<a href="{{ '/' | relative_url }}">Home</a>{% endunless %}
+    <a href="{{ '/research/' | relative_url }}"{% if page.url contains '/research/' %} aria-current="page"{% endif %}>Research</a>
+    <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Writing</a>
   </nav>
 </header>
