@@ -148,6 +148,32 @@ main > h1:first-child {
   color: var(--accent);
 }
 
+.timeline strong {
+  flex-basis: 180px;
+}
+
+/* Height is set by assets/js/scroll-list.js when a list has more than 5 items */
+.scroll-list.is-scrollable {
+  position: relative;
+  padding-right: 16px;
+  overflow-y: auto;
+}
+
+/* Keep the scrollbar visible so it is clear there is more to see */
+.scroll-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scroll-list::-webkit-scrollbar-track {
+  border-radius: 4px;
+  background: var(--line);
+}
+
+.scroll-list::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+  background: var(--accent);
+}
+
 .entry {
   margin-bottom: 32px;
 }
@@ -243,5 +269,14 @@ mjx-container[display="true"] {
   .photo {
     float: none;
     margin: 0 0 36px;
+  }
+
+  .timeline li {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .timeline strong {
+    flex-basis: auto;
   }
 }
